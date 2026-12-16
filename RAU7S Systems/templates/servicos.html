@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços | RAU7S Corp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/servicos.css') }}">
+</head>
+<body>
+    <header>
+        <a href="{{ url_for('index') }}" class="logo-link">
+            <img src="{{ url_for('static', filename='img/logo1.jpeg') }}" alt="Logo RAU7S Corp">
+        </a>
+        <nav>
+            <a href="{{ url_for('index') }}">Início</a>
+            <a href="{{ url_for('sobre') }}">Sobre</a>
+            <a href="{{ url_for('servicos') }}" class="ativo">Serviços</a>
+            <a href="{{ url_for('portfolio') }}">Portfólio</a>
+            <a href="{{ url_for('equipe') }}">Equipe</a>
+            <a href="{{ url_for('contato') }}">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cabecalho-pagina">
+            <span class="badge">O QUE DESENVOLVEMOS</span>
+            <h1>Soluções Tecnológicas Sob Medida</h1>
+            <p>Do back-end robusto à interface final, construímos todo o ecossistema digital da sua empresa.</p>
+        </section>
+
+        <section class="destaque-infra">
+            <div class="infra-imagem">
+                <img src="{{ url_for('static', filename='img/servidores.jpeg') }}" alt="Infraestrutura de servidores e redes RAU7S Corp">
+            </div>
+            <div class="infra-texto">
+                <h2>Infraestrutura &amp; Engenharia Full-Stack</h2>
+                <p>Projetamos sistemas de missão crítica apoiados em servidores de alta velocidade, bancos de dados otimizados e protocolos modernos de segurança.</p>
+            </div>
+        </section>
+
+        <section class="servicos-lista">
+            <div class="servico-item">
+                <span class="tag-num">01</span>
+                <h3>Sistemas Web Corporativos</h3>
+                <p>Desenvolvimento de plataformas ERP, CRM e painéis administrativos personalizados com Python, Flask e HTML/CSS moderno.</p>
+            </div>
+            <div class="servico-item">
+                <span class="tag-num">02</span>
+                <h3>APIs &amp; Integração de Sistemas</h3>
+                <p>Construção de APIs RESTful seguras para conectar ERPs, meios de pagamento, logística e aplicativos externos.</p>
+            </div>
+            <div class="servico-item">
+                <span class="tag-num">03</span>
+                <h3>Automação &amp; Inteligência de Dados</h3>
+                <p>Robôs de automação e pipelines de dados que eliminam gargalos operacionais e aceleram a tomada de decisão.</p>
+            </div>
+            <div class="servico-item">
+                <span class="tag-num">04</span>
+                <h3>Cloud &amp; Arquitetura Escalável</h3>
+                <p>Implantação, monitoramento contínuo e otimização de performance em ambientes de nuvem de alta disponibilidade.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RAU7S Corp &middot; Systems Development Company. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

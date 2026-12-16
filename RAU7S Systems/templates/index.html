@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAU7S Corp | Systems Development Company</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+</head>
+<body>
+    <header>
+        <a href="{{ url_for('index') }}" class="logo-link">
+            <img src="{{ url_for('static', filename='img/logo1.jpeg') }}" alt="Logo RAU7S Corp">
+        </a>
+        <nav>
+            <a href="{{ url_for('index') }}" class="ativo">Início</a>
+            <a href="{{ url_for('sobre') }}">Sobre</a>
+            <a href="{{ url_for('servicos') }}">Serviços</a>
+            <a href="{{ url_for('portfolio') }}">Portfólio</a>
+            <a href="{{ url_for('equipe') }}">Equipe</a>
+            <a href="{{ url_for('contato') }}">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-conteudo">
+                <span class="badge">SYSTEMS DEVELOPMENT COMPANY</span>
+                <h1>Engenharia de Software com Precisão Minimalista.</h1>
+                <p>A <strong>RAU7S Corp</strong> projeta sistemas corporativos sob medida, plataformas web escaláveis e infraestruturas de alta disponibilidade para empresas que lideram o mercado.</p>
+                <div class="acoes">
+                    <a href="{{ url_for('servicos') }}" class="btn-primario">Explorar Soluções</a>
+                    <a href="{{ url_for('portfolio') }}" class="btn-secundario">Ver Projetos</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="{{ url_for('static', filename='img/hero.jpeg') }}" alt="Estação de engenharia de software da RAU7S Corp">
+            </div>
+        </section>
+
+        <section class="pilares">
+            <article class="card">
+                <span class="indice">01</span>
+                <h3>Arquitetura Limpa</h3>
+                <p>Sistemas estruturados com código modular, manutenção simplificada e desempenho otimizado em cada camada.</p>
+            </article>
+            <article class="card">
+                <span class="indice">02</span>
+                <h3>Segurança &amp; Escala</h3>
+                <p>Proteção nativa de dados e infraestrutura preparada para crescer junto com a operação do seu negócio.</p>
+            </article>
+            <article class="card">
+                <span class="indice">03</span>
+                <h3>Interfaces Intuitivas</h3>
+                <p>Design funcional focado em clareza visual, velocidade de navegação e produtividade real para os usuários.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RAU7S Corp &middot; Systems Development Company. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

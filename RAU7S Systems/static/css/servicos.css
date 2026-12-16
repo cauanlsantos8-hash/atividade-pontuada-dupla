@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0A1624;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background-color: rgba(6, 14, 24, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #16263B;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-link img {
+    height: 52px;
+    display: block;
+    border-radius: 6px;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: #CBD5E1;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.25s ease;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: #0066FF;
+}
+
+main {
+    flex: 1;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+.cabecalho-pagina {
+    text-align: center;
+    padding: 64px 0 40px;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.badge {
+    display: inline-block;
+    color: #0066FF;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 2.2px;
+    margin-bottom: 12px;
+}
+
+.cabecalho-pagina h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.45rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.cabecalho-pagina p {
+    color: #94A3B8;
+    font-size: 1.05rem;
+}
+
+.destaque-infra {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    background-color: #0E1D30;
+    border: 1px solid #16263B;
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 36px;
+}
+
+.infra-imagem img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.infra-texto h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.55rem;
+    margin-bottom: 14px;
+}
+
+.infra-texto p {
+    color: #94A3B8;
+    font-size: 1rem;
+}
+
+.servicos-lista {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    padding-bottom: 80px;
+}
+
+.servico-item {
+    background-color: #0E1D30;
+    padding: 32px;
+    border-radius: 12px;
+    border: 1px solid #16263B;
+    transition: border-color 0.25s ease;
+}
+
+.servico-item:hover {
+    border-color: #0066FF;
+}
+
+.tag-num {
+    color: #0066FF;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.15rem;
+}
+
+.servico-item h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.25rem;
+    margin: 10px 0 12px;
+}
+
+.servico-item p {
+    color: #94A3B8;
+    font-size: 0.96rem;
+}
+
+footer {
+    text-align: center;
+    padding: 26px 5%;
+    background-color: #060E18;
+    border-top: 1px solid #16263B;
+    color: #64748B;
+    font-size: 0.88rem;
+}
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 14px;
+    }
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+    .destaque-infra,
+    .servicos-lista {
+        grid-template-columns: 1fr;
+    }
+}

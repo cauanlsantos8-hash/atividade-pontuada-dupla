@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre | RAU7S Corp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sobre.css') }}">
+</head>
+<body>
+    <header>
+        <a href="{{ url_for('index') }}" class="logo-link">
+            <img src="{{ url_for('static', filename='img/logo1.jpeg') }}" alt="Logo RAU7S Corp">
+        </a>
+        <nav>
+            <a href="{{ url_for('index') }}">Início</a>
+            <a href="{{ url_for('sobre') }}" class="ativo">Sobre</a>
+            <a href="{{ url_for('servicos') }}">Serviços</a>
+            <a href="{{ url_for('portfolio') }}">Portfólio</a>
+            <a href="{{ url_for('equipe') }}">Equipe</a>
+            <a href="{{ url_for('contato') }}">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cabecalho-pagina">
+            <span class="badge">NOSSA ESSÊNCIA</span>
+            <h1>Lógica, Rigor e Visão de Futuro</h1>
+            <p>Transformamos desafios operacionais complexos em sistemas elegantes e eficientes.</p>
+        </section>
+
+        <section class="sobre-grid">
+            <div class="sobre-texto">
+                <h2>A História da RAU7S Corp</h2>
+                <p>Fundada sob o princípio de que a tecnologia deve simplificar — e nunca complicar — a rotina corporativa, a <strong>RAU7S Corp</strong> combina engenharia de software sólida com design funcional.</p>
+                <p>Nosso emblema, o número <strong>7 invertido</strong>, simboliza nossa metodologia: analisar cada problema sob uma perspectiva única para encontrar a solução mais direta e inteligente.</p>
+            </div>
+            <div class="sobre-imagem">
+                <img src="{{ url_for('static', filename='img/equipe.jpeg') }}" alt="Engenheiros planejando arquitetura na RAU7S Corp">
+            </div>
+        </section>
+
+        <section class="mvv">
+            <div class="mvv-card">
+                <h3>Missão</h3>
+                <p>Entregar software confiável, rápido e sob medida que impulsione a eficiência operacional de nossos clientes.</p>
+            </div>
+            <div class="mvv-card">
+                <h3>Visão</h3>
+                <p>Consolidar-se como referência em desenvolvimento de sistemas corporativos e arquitetura cloud até 2030.</p>
+            </div>
+            <div class="mvv-card">
+                <h3>Valores</h3>
+                <p>Transparência técnica, excelência no código, compromisso com prazos e evolução constante.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RAU7S Corp &middot; Systems Development Company. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
