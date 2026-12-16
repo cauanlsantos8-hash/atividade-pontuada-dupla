@@ -4,15 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contato | RAU7S Corp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/contato.css') }}">
 </head>
 <body>
     <header>
-        <div class="logo-container">
-            <a href="{{ url_for('index') }}">
-                <img src="{{ url_for('static', filename='img/logo1.jpeg') }}" alt="Logo RAU7S Corp">
-            </a>
-        </div>
+        <a href="{{ url_for('index') }}" class="logo-link">
+            <img src="{{ url_for('static', filename='img/logo1.jpeg') }}" alt="Logo RAU7S Corp">
+        </a>
         <nav>
             <a href="{{ url_for('index') }}">Início</a>
             <a href="{{ url_for('sobre') }}">Sobre</a>
@@ -24,39 +25,46 @@
     </header>
 
     <main>
-        <section class="topo-pagina">
-            <h1>Entre em Contato</h1>
-            <p>Pronto para tirar seu sistema do papel? Fale com nossa equipe.</p>
+        <section class="cabecalho-pagina">
+            <span class="badge">FALE CONOSCO</span>
+            <h1>Inicie Seu Próximo Projeto</h1>
+            <p>Entre em contato com nossa equipe técnica para planejar o sistema ideal para sua operação.</p>
         </section>
 
-        <section class="contato-container">
-            <div class="contato-info">
-                <img src="{{ url_for('static', filename='img/logo2.jpeg') }}" alt="RAU7S Corp Contato">
-                <h3>Canais Diretos</h3>
-                <p><strong>Endereço:</strong> Senai Dendezeiros - Salvador - Bahia</p>
-                <p><strong>E-mail - 1:</strong> allana.l.silva6@ba.estudante.senai.br</p>
-                <p><strong>E-mail - 2:</strong> cauan.l.santos8@ba.estudante.senai.br</p>
-                <p><strong>Telefone:</strong> (71) 99342 - 8463</p>
-                <p><strong>Redes:</strong> @Rau7s_Corp (GitHub / LinkedIn)</p>
+        <section class="contato-grid">
+            <div class="contato-detalhes">
+                <img src="{{ url_for('static', filename='img/hero.jpeg') }}" alt="Escritório de desenvolvimento RAU7S Corp">
+                <div class="info-lista">
+                    <h3>Canais Oficiais</h3>
+                    <p><strong>Endereço:</strong> Senai - Dendezeiros, &mdash; Salvador - BA</p>
+                    <p><strong>E-mail - 1:</strong> allana.l.silva6@ba.estudante.senai.br</p>
+                    <p><strong>E-mail - 2:</strong> cauan.l.santos8@ba.estudante.senai.br</p>
+                    <p><strong>Telefone:</strong> +55 (71) 9 9342-8463</p>
+                    <p><strong>Redes &amp; Código:</strong> https://github.com/cauanlsantos8-hash/atividade-pontuada-dupla &middot; @Rau7s_Corp</p>
+                </div>
             </div>
 
             <form class="contato-form" action="#" method="post">
+                <h3>Envie uma Mensagem</h3>
                 <label for="nome">Nome Completo</label>
-                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                <input type="text" id="nome" name="nome" placeholder="Ex.: Allana Lima" required>
 
                 <label for="email">E-mail Corporativo</label>
-                <input type="email" id="email" name="email" placeholder="voce@empresa.com" required>
+                <input type="email" id="email" name="email" placeholder="mariana@suaempresa.com.br" required>
 
-                <label for="mensagem">Detalhes do Projeto</label>
-                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Descreva o sistema que você precisa..." required></textarea>
+                <label for="assunto">Tipo de Projeto</label>
+                <input type="text" id="assunto" name="assunto" placeholder="Ex.: Sistema Web, API ou Automação" required>
 
-                <button type="submit">Enviar Mensagem</button>
+                <label for="mensagem">Descrição da Demanda</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte brevemente sobre os objetivos e prazos do sistema..." required></textarea>
+
+                <button type="submit">Solicitar Contato Técnico</button>
             </form>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 RAU7S Corp - Systems Development Company. Todos os direitos reservados.</p>
+        <p>&copy; 2026 RAU7S Corp &middot; Systems Development Company. Todos os direitos reservados.</p>
     </footer>
 </body>
 </html>

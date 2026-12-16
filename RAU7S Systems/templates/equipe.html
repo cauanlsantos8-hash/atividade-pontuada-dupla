@@ -4,15 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Equipe | RAU7S Corp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/equipe.css') }}">
 </head>
 <body>
     <header>
-        <div class="logo-container">
-            <a href="{{ url_for('index') }}">
-                <img src="{{ url_for('static', filename='img/logo1.jpeg') }}" alt="Logo RAU7S Corp">
-            </a>
-        </div>
+        <a href="{{ url_for('index') }}" class="logo-link">
+            <img src="{{ url_for('static', filename='img/logo1.jpeg') }}" alt="Logo RAU7S Corp">
+        </a>
         <nav>
             <a href="{{ url_for('index') }}">Início</a>
             <a href="{{ url_for('sobre') }}">Sobre</a>
@@ -24,30 +25,35 @@
     </header>
 
     <main>
-        <section class="topo-pagina">
-            <h1>Nossa Equipe</h1>
-            <p>Os especialistas por trás da arquitetura e do código da RAU7S Corp.</p>
+        <section class="cabecalho-pagina">
+            <span class="badge">NOSSO TIME</span>
+            <h1>Mentes por Trás do Código</h1>
+            <p>Especialistas dedicados a projetar, testar e escalar cada linha de software da RAU7S Corp.</p>
         </section>
 
-        <section class="equipe-grid">
+        <section class="banner-equipe">
+            <img src="{{ url_for('static', filename='img/equipe.jpeg') }}" alt="Time de engenharia da RAU7S Corp em colaboração">
+        </section>
+
+        <section class="membros-grid">
             <div class="membro-card">
-                <img src="{{ url_for('static', filename='img/logo3.jpeg') }}" alt="Allana Lima">
-                <h3>Cauan Santos</h3>
+                <div class="avatar-sigla">CS</div>
+                <h3>Allana Lima</h3>
                 <span class="cargo">Co-Fundador &amp; Arquiteto Back-End</span>
-                <p>Especialista em Python, Flask, modelagem de dados e estruturação de servidores de alta disponibilidade.</p>
+                <p>Responsável pela arquitetura em Python e Flask, modelagem de dados, segurança de rotas e integração de servidores.</p>
             </div>
 
             <div class="membro-card">
-                <img src="{{ url_for('static', filename='img/logo3.jpeg') }}" alt="Parceiro de Equipe">
+                <div class="avatar-sigla">LA</div>
                 <h3>Cauan Luz</h3>
                 <span class="cargo">Co-Fundador &amp; Engenheiro Front-End</span>
-                <p>Focado em interfaces responsivas, experiência do usuário (UI/UX) e integração de sistemas web.</p>
+                <p>Especialista em design de interfaces minimalistas, arquitetura CSS responsiva e experiência do usuário (UI/UX).</p>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 RAU7S Corp - Systems Development Company. Todos os direitos reservados.</p>
+        <p>&copy; 2026 RAU7S Corp &middot; Systems Development Company. Todos os direitos reservados.</p>
     </footer>
 </body>
 </html>

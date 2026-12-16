@@ -4,15 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfólio | RAU7S Corp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/portfolio.css') }}">
 </head>
 <body>
     <header>
-        <div class="logo-container">
-            <a href="{{ url_for('index') }}">
-                <img src="{{ url_for('static', filename='img/logo1.jpeg') }}" alt="Logo RAU7S Corp">
-            </a>
-        </div>
+        <a href="{{ url_for('index') }}" class="logo-link">
+            <img src="{{ url_for('static', filename='img/logo1.jpeg') }}" alt="Logo RAU7S Corp">
+        </a>
         <nav>
             <a href="{{ url_for('index') }}">Início</a>
             <a href="{{ url_for('sobre') }}">Sobre</a>
@@ -24,43 +25,44 @@
     </header>
 
     <main>
-        <section class="topo-pagina">
+        <section class="cabecalho-pagina">
+            <span class="badge">CASES DE SUCESSO</span>
             <h1>Projetos Entregues</h1>
-            <p>Conheça alguns dos sistemas desenvolvidos pela RAU7S Corp.</p>
+            <p>Conheça alguns dos sistemas desenvolvidos pela RAU7S Corp que transformam operações reais.</p>
         </section>
 
         <section class="projetos-grid">
             <article class="projeto-card">
-                <img src="{{ url_for('static', filename='img/logo2.jpeg') }}" alt="Sistema NexusLog">
-                <div class="projeto-info">
-                    <span class="categoria">LOGÍSTICA &amp; ERP</span>
-                    <h3>NexusLog Cloud</h3>
-                    <p>Plataforma de rastreamento de frotas em tempo real e gestão inteligente de estoque para transportadoras.</p>
-                </div>
-            </article>
-
-            <article class="projeto-card">
-                <img src="{{ url_for('static', filename='img/logo3.jpeg') }}" alt="Sistema FinCore">
-                <div class="projeto-info">
-                    <span class="categoria">FINTECH</span>
+                <img src="{{ url_for('static', filename='img/dashboard.jpeg') }}" alt="Dashboard Analítico FinCore">
+                <div class="projeto-corpo">
+                    <span class="categoria">FINTECH &amp; ANALYTICS</span>
                     <h3>FinCore Analytics</h3>
-                    <p>Dashboard financeiro com conciliação bancária automatizada e relatórios preditivos de fluxo de caixa.</p>
+                    <p>Painel executivo com indicadores financeiros em tempo real, monitoramento de APIs e relatórios automatizados de fluxo de caixa.</p>
                 </div>
             </article>
 
             <article class="projeto-card">
-                <img src="{{ url_for('static', filename='img/logo2.jpeg') }}" alt="Sistema MedSync">
-                <div class="projeto-info">
-                    <span class="categoria">SAÚDE DIGITAL</span>
-                    <h3>MedSync Portal</h3>
-                    <p>Sistema integrado de prontuário eletrônico e agendamento online.</p>
+                <img src="{{ url_for('static', filename='img/servidores.jpeg') }}" alt="Infraestrutura NexusCloud">
+                <div class="projeto-corpo">
+                    <span class="categoria">CLOUD &amp; INFRAESTRUTURA</span>
+                    <h3>NexusCloud Core</h3>
+                    <p>Orquestrador de servidores distribuídos com balanceamento automático de carga e telemetria contínua de rede.</p>
+                </div>
+            </article>
+
+            <article class="projeto-card">
+                <img src="{{ url_for('static', filename='img/hero.jpeg') }}" alt="Plataforma DevFlow IDE">
+                <div class="projeto-corpo">
+                    <span class="categoria">ENGENHARIA &amp; ERP</span>
+                    <h3>RAU7S Flow ERP</h3>
+                    <p>Sistema integrado de gestão empresarial com controle de estoque, faturamento eletrônico e auditoria completa de processos.</p>
                 </div>
             </article>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 RAU7S Corp - Systems Development Company. Todos os direitos reservados.</p>
+        <p>&copy; 2026 RAU7S Corp &middot; Systems Development Company. Todos os direitos reservados.</p>
     </footer>
 </body>
 </html>
