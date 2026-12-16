@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipe | RAU7S Corp</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/equipe.css') }}">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="{{ url_for('index') }}">
+                <img src="{{ url_for('static', filename='img/logo1.jpeg') }}" alt="Logo RAU7S Corp">
+            </a>
+        </div>
+        <nav>
+            <a href="{{ url_for('index') }}">Início</a>
+            <a href="{{ url_for('sobre') }}">Sobre</a>
+            <a href="{{ url_for('servicos') }}">Serviços</a>
+            <a href="{{ url_for('portfolio') }}">Portfólio</a>
+            <a href="{{ url_for('equipe') }}" class="ativo">Equipe</a>
+            <a href="{{ url_for('contato') }}">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="topo-pagina">
+            <h1>Nossa Equipe</h1>
+            <p>Os especialistas por trás da arquitetura e do código da RAU7S Corp.</p>
+        </section>
+
+        <section class="equipe-grid">
+            <div class="membro-card">
+                <img src="{{ url_for('static', filename='img/logo3.jpeg') }}" alt="Allana Lima">
+                <h3>Cauan Santos</h3>
+                <span class="cargo">Co-Fundador &amp; Arquiteto Back-End</span>
+                <p>Especialista em Python, Flask, modelagem de dados e estruturação de servidores de alta disponibilidade.</p>
+            </div>
+
+            <div class="membro-card">
+                <img src="{{ url_for('static', filename='img/logo3.jpeg') }}" alt="Parceiro de Equipe">
+                <h3>Cauan Luz</h3>
+                <span class="cargo">Co-Fundador &amp; Engenheiro Front-End</span>
+                <p>Focado em interfaces responsivas, experiência do usuário (UI/UX) e integração de sistemas web.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RAU7S Corp - Systems Development Company. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

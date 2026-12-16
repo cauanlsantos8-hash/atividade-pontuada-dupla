@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | RAU7S Corp</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/portfolio.css') }}">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="{{ url_for('index') }}">
+                <img src="{{ url_for('static', filename='img/logo1.jpeg') }}" alt="Logo RAU7S Corp">
+            </a>
+        </div>
+        <nav>
+            <a href="{{ url_for('index') }}">Início</a>
+            <a href="{{ url_for('sobre') }}">Sobre</a>
+            <a href="{{ url_for('servicos') }}">Serviços</a>
+            <a href="{{ url_for('portfolio') }}" class="ativo">Portfólio</a>
+            <a href="{{ url_for('equipe') }}">Equipe</a>
+            <a href="{{ url_for('contato') }}">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="topo-pagina">
+            <h1>Projetos Entregues</h1>
+            <p>Conheça alguns dos sistemas desenvolvidos pela RAU7S Corp.</p>
+        </section>
+
+        <section class="projetos-grid">
+            <article class="projeto-card">
+                <img src="{{ url_for('static', filename='img/logo2.jpeg') }}" alt="Sistema NexusLog">
+                <div class="projeto-info">
+                    <span class="categoria">LOGÍSTICA &amp; ERP</span>
+                    <h3>NexusLog Cloud</h3>
+                    <p>Plataforma de rastreamento de frotas em tempo real e gestão inteligente de estoque para transportadoras.</p>
+                </div>
+            </article>
+
+            <article class="projeto-card">
+                <img src="{{ url_for('static', filename='img/logo3.jpeg') }}" alt="Sistema FinCore">
+                <div class="projeto-info">
+                    <span class="categoria">FINTECH</span>
+                    <h3>FinCore Analytics</h3>
+                    <p>Dashboard financeiro com conciliação bancária automatizada e relatórios preditivos de fluxo de caixa.</p>
+                </div>
+            </article>
+
+            <article class="projeto-card">
+                <img src="{{ url_for('static', filename='img/logo2.jpeg') }}" alt="Sistema MedSync">
+                <div class="projeto-info">
+                    <span class="categoria">SAÚDE DIGITAL</span>
+                    <h3>MedSync Portal</h3>
+                    <p>Sistema integrado de prontuário eletrônico e agendamento online.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RAU7S Corp - Systems Development Company. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
