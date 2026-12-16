@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0A1624;
+    color: #FFFFFF;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background-color: #060E18;
+    border-bottom: 1px solid #16263B;
+}
+
+.logo-container img {
+    height: 55px;
+    border-radius: 6px;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin-left: 24px;
+    font-weight: 500;
+}
+
+nav a:hover, nav a.ativo {
+    color: #0066FF;
+}
+
+.topo-pagina {
+    text-align: center;
+    padding: 60px 8% 40px;
+}
+
+.topo-pagina h1 {
+    font-size: 2.4rem;
+}
+
+.topo-pagina p {
+    color: #94A3B8;
+    margin-top: 8px;
+}
+
+.projetos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    padding: 10px 8% 80px;
+}
+
+.projeto-card {
+    background-color: #102033;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #16263B;
+}
+
+.projeto-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.projeto-info {
+    padding: 24px;
+}
+
+.categoria {
+    color: #0066FF;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.projeto-info h3 {
+    margin: 8px 0 12px;
+}
+
+.projeto-info p {
+    color: #CBD5E1;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #060E18;
+    border-top: 1px solid #16263B;
+    color: #94A3B8;
+    font-size: 0.9rem;
+}
